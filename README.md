@@ -25,6 +25,7 @@ The project also provides an interactive user-input feature that allows users to
 
 ## Live Prediction Demo
 
+```text
 ----- Predict Heart Disease for New Patient Information -----
 Enter Age: 61
 Enter Sex (1 = Male, 0 = Female): 0
@@ -38,9 +39,10 @@ File: Demo.gif
 
 Prediction (0 = No Heart Disease, 1 = Heart Disease):  0
 Probability of Heart Disease: 14.06 %
-
+```
 ![Heart Disease Prediction Demo](Heart_Disease_Prediction_Demo/Patient_One_Demo.gif)
 
+```text
 ----- Predict Heart Disease for New Patient Information -----
 Enter Age: 75
 Enter Sex (1 = Male, 0 = Female): 1
@@ -54,7 +56,7 @@ File: Demo.gif
 
 Prediction (0 = No Heart Disease, 1 = Heart Disease):  1
 Probability of Heart Disease: 50.79 %
-
+```
 ![Heart Disease Prediction Demo](Heart_Disease_Prediction_Demo/Patient_Two_Demo.gif)
 
 Note: This GIF demonstrates the input and prediction workflow visually. The actual model prediction is calculated before the animation starts; the animation then presents those results as if they are appearing live. Also, the predicted probability is an educational model output, not a clinically validated personal risk estimate.
